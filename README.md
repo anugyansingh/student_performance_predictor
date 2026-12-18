@@ -36,3 +36,12 @@ UCI Student Performance Dataset.
 
 ## Disclaimer
 Predictions are educational estimates based on historical data and are not guaranteed academic outcomes.
+
+
+
+
+## Live Demo
+[Click here to use the Student Performance Predictor](https://studentperformancepredictor-hremuqrppacahjsghe8gpc.streamlit.app)
+
+## GitHub Repository
+https://github.com/anugyansingh/student_performance_predictor
